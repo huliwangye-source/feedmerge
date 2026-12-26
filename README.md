@@ -1,6 +1,6 @@
 # feedmerge
 
-[![CI](https://github.com/rssfeedx/feedmerge/actions/workflows/ci.yml/badge.svg)](https://github.com/rssfeedx/feedmerge/actions/workflows/ci.yml)
+[![CI](https://github.com/huliwangye-source/feedmerge/actions/workflows/ci.yml/badge.svg)](https://github.com/huliwangye-source/feedmerge/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/feedmerge.svg)](https://www.npmjs.com/package/feedmerge)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
