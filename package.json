@@ -1,0 +1,41 @@
+{
+  "name": "feedmerge",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI that merges multiple RSS/Atom feeds into one, deduplicates entries and filters by keyword",
+  "license": "MIT",
+  "author": "RSSFeedX <support@rssfeedx.com> (https://rssfeedx.com)",
+  "homepage": "https://github.com/rssfeedx/feedmerge",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rssfeedx/feedmerge.git"
+  },
+  "bugs": "https://github.com/rssfeedx/feedmerge/issues",
+  "keywords": [
+    "feed",
+    "atom",
+    "rss2",
+    "merge",
+    "aggregate",
+    "cli",
+    "syndication",
+    "opml",
+    "filter"
+  ],
+  "type": "commonjs",
+  "main": "lib/merge.js",
+  "bin": {
+    "feedmerge": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  }
+}
