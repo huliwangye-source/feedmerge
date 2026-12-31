@@ -1,18 +1,18 @@
-# feedmerge
+# feed-merge
 
 [![CI](https://github.com/huliwangye-source/feedmerge/actions/workflows/ci.yml/badge.svg)](https://github.com/huliwangye-source/feedmerge/actions/workflows/ci.yml)
-[![npm](https://img.shields.io/npm/v/feedmerge.svg)](https://www.npmjs.com/package/feedmerge)
+[![npm](https://img.shields.io/npm/v/feed-merge.svg)](https://www.npmjs.com/package/feed-merge)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **Merge multiple RSS 2.0 / Atom feeds into one clean RSS 2.0 stream — from the command line, with zero dependencies.**
 
 ```bash
-npx feedmerge https://a.dev/feed.xml https://b.dev/feed -o merged.xml
+npx feed-merge https://a.dev/feed.xml https://b.dev/feed -o merged.xml
 ```
 
 ## Why
 
-Most feed mergers are hosted services: you paste your sources into someone's web app and hope it stays up. `feedmerge` runs the merge locally — pipe it into cron, a static site generator, or your own reader. No accounts, no API keys, no rate limits.
+Most feed mergers are hosted services: you paste your sources into someone's web app and hope it stays up. `feed-merge` runs the merge locally — pipe it into cron, a static site generator, or your own reader. No accounts, no API keys, no rate limits.
 
 - **Zero dependencies** — one small file, nothing to audit, nothing to break
 - **Deduplication** — the same story syndicated to two feeds appears once (first occurrence wins)
@@ -23,7 +23,7 @@ Most feed mergers are hosted services: you paste your sources into someone's web
 ## Install
 
 ```bash
-npm install -g feedmerge   # or just: npx feedmerge ...
+npm install -g feed-merge   # or just: npx feed-merge ...
 ```
 
 Requires Node 18+ (uses global `fetch`).
@@ -31,7 +31,7 @@ Requires Node 18+ (uses global `fetch`).
 ## Usage
 
 ```
-feedmerge <url>... [options]
+feed-merge <url>... [options]
 
   -o, --out <file>         Write result to a file (default: stdout)
   -l, --limit <n>          Keep at most <n> items
@@ -48,32 +48,32 @@ feedmerge <url>... [options]
 Merge two blogs into one file:
 
 ```bash
-feedmerge https://blog1.dev/feed.xml https://blog2.dev/feed.xml -o merged.xml
+feed-merge https://blog1.dev/feed.xml https://blog2.dev/feed.xml -o merged.xml
 ```
 
 A noise-free "reading list" feed: exclude sponsored posts, cap at 50 items:
 
 ```bash
-feedmerge https://hnrss.org/frontpage https://feeds.bbci.co.uk/news/rss.xml \
+feed-merge https://hnrss.org/frontpage https://feeds.bbci.co.uk/news/rss.xml \
   -x "sponsored,deal" -l 50 -t "My Reading List"
 ```
 
 Keep only posts about a topic:
 
 ```bash
-feedmerge https://a.dev/feed https://b.dev/feed -i "homeassistant,rss"
+feed-merge https://a.dev/feed https://b.dev/feed -i "homeassistant,rss"
 ```
 
 Cron job that rebuilds a merged feed every hour:
 
 ```
-0 * * * * feedmerge https://a.dev/feed https://b.dev/feed -o /var/www/merged.xml
+0 * * * * feed-merge https://a.dev/feed https://b.dev/feed -o /var/www/merged.xml
 ```
 
 ## Programmatic API
 
 ```js
-const { fetchFeed, mergeFeeds, toRss } = require('feedmerge');
+const { fetchFeed, mergeFeeds, toRss } = require('feed-merge');
 
 const feeds = await Promise.all([
   fetchFeed('https://a.dev/feed.xml'),
