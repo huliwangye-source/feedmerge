@@ -1,13 +1,14 @@
 {
-  "name": "feedmerge",
-  "version": "1.0.0",
+  "name": "feed-merge",
+  "version": "1.0.2",
   "description": "Zero-dependency CLI that merges multiple RSS/Atom feeds into one, deduplicates entries and filters by keyword",
   "license": "MIT",
   "author": "RSSFeedX <support@rssfeedx.com> (https://rssfeedx.com)",
   "homepage": "https://github.com/huliwangye-source/feedmerge",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/huliwangye-source/feedmerge.git"
+    "url": "git+https://github.com/huliwangye-source/feedmerge.git",
+    "directory": null
   },
   "bugs": "https://github.com/huliwangye-source/feedmerge/issues",
   "keywords": [
@@ -24,7 +25,8 @@
   "type": "commonjs",
   "main": "lib/merge.js",
   "bin": {
-    "feedmerge": "./index.js"
+    "feed-merge": "index.js",
+    "feedmerge": "index.js"
   },
   "files": [
     "index.js",
