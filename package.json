@@ -1,11 +1,11 @@
 {
   "name": "feed-merge",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Zero-dependency CLI that merges multiple RSS/Atom feeds into one, deduplicates entries and filters by keyword",
   "license": "MIT",
   "author": "RSSFeedX <support@rssfeedx.com> (https://rssfeedx.com)",
-  "homepage": "https://github.com/huliwangye-source/feedmerge",
-  "repository": {
+    "homepage": "https://rssfeedx.com/tools/feed-merge/",
+   "repository": {
     "type": "git",
     "url": "git+https://github.com/huliwangye-source/feedmerge.git",
     "directory": null
